@@ -75,7 +75,7 @@ To design and simulate a CMOS inverter circuit using Synopsys EDA tools, analyze
 
 
 
-
+...
 
 
 
